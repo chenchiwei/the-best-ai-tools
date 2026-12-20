@@ -69,6 +69,7 @@ This project collects the best AI tools from [AITop3](https://www.aitop3.com), o
 - [Raycast](https://www.raycast.com?utm_source=aitop3) - Raycast is an extendable launcher for productivity tools and task completion.
 - [Craft](https://craft.do?utm_source=aitop3) - An all-in-one workspace for notes, tasks, planning, and research with offline capabilities.
 - [Planable](http://planable.io?utm_source=aitop3) - Social media collaboration platform for planning, approving, and scheduling content.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Ai Chatbot
 
