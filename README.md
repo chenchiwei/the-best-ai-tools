@@ -325,6 +325,7 @@ This project collects the best AI tools from [AITop3](https://www.aitop3.com), o
 - [unbounce](https://unbounce.grsm.io/88hfnn3whtem) - Landing page platform with AI, A/B testing, and integrations to boost conversions.
 - [PromptBase](https://promptbase.com?utm_source=aitop3) - Prompt marketplace for buying and selling AI prompts.
 - [Sell on Oncely](https://oncely.com/?ref=TOOLIFY) - AI lifetime deals marketplace with up to 95% off on AI software.
+- [Sofia](https://www.sofia-post.com/en) - Turns photos shared through WhatsApp into social captions and schedules posts after approval.
 - [VWO](https://affiliates.vwo.com/6qcfl11ahf3d) - VWO is a digital experience optimization platform for experimentation and conversion rate optimization.
 - [PPSPY - Dropshipping by AI](https://www.ppspy.com/?ref=6H05H8) - Shopify spy tool for dropshipping and sales tracking with AI-powered market research.
 
