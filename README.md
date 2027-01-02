@@ -160,6 +160,7 @@ This project collects the best AI tools from [AITop3](https://www.aitop3.com), o
 
 - [OpenAI](https://openai.com?utm_source=aitop3) - AI research and deployment company focused on building safe and beneficial AGI.
 - [OpenAI Sora](https://sora.chatgpt.com?utm_source=aitop3) - AI model creating realistic videos from text, images, or existing videos.
+- [GenPlenty](https://genplenty.com/) - Create a video from a photo and a written description of subject or camera movement.
 - [klingai.com](https://klingai.com?utm_source=aitop3) - AI creative platform for generating images and videos.
 - [VEED.IO](https://veed.io?utm_source=aitop3) - Online video editor with AI tools for creating professional videos quickly and easily.
 - [Candy.ai](https://candy.ai?via=aitop3) - AI companion platform for chat, video, voice, and character creation.
